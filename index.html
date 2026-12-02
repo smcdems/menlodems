@@ -5,12 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Menlo Dems</title>
   <style>
-    body { font-family: -apple-system, system-ui, sans-serif; max-width: 36rem; margin: 4rem auto; padding: 0 1rem; color: #222; line-height: 1.5; }
-    h1 { font-weight: 600; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #fff; }
+    .banner {
+      background: #1b3553; color: #fff; padding: 1.5rem 1.25rem; width: min(30rem, 90vw); box-sizing: border-box;
+      font-family: "DIN Condensed", "Avenir Next Condensed", "Arial Narrow", sans-serif; font-weight: 700;
+      text-transform: uppercase; text-align: center;
+    }
+    .rule { display: flex; align-items: center; gap: 0.75rem; font-size: clamp(1rem, 5vw, 1.4rem); }
+    .rule::before, .rule::after { content: ""; flex: 1; border-top: 2px solid #f6c443; }
+    .big { color: #f6c443; font-size: clamp(1.9rem, 10vw, 3rem); line-height: 1.05; margin: 0.4rem 0 0.6rem; }
+    .last { font-size: clamp(1.1rem, 5.6vw, 1.6rem); margin-top: 0.4rem; }
+    .dot { color: #f6c443; }
   </style>
 </head>
 <body>
-  <h1>Menlo Dems</h1>
-  <p>Democrats in Menlo Park, California.</p>
+  <div class="banner">
+    <h1 class="big">Good Democrats<br>Working for You</h1>
+    <div class="rule">San Mateo County</div>
+    <div class="last">Central Committee <span class="dot">&bull;</span> District 4</div>
+  </div>
 </body>
 </html>
